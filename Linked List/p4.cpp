@@ -54,7 +54,7 @@ void LinkedList::search(int d)
         cur = cur->next;    
     }while(cur != head);
 
-    cout<<"Element npt found"<<endl;
+    cout<<"Element not found"<<endl;
     return;
 }
 
@@ -134,11 +134,11 @@ int main()
     cll.push_front(15);
     cll.push_front(25);
     cll.push_front(35);
-    cll.push_back(32);
+    cll.push_back(38);
 
     cll.printList();
 
-    cll.search(38);
+    cll.search(20);
     
     
 }
